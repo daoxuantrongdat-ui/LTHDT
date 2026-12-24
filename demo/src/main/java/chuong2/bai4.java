@@ -1,38 +1,40 @@
 package chuong2;
 
 import java.util.Scanner;
-//Bài 3.
-//Viết chương trình xây dựng lớp phép tính gồm 2 thuộc tính x và y số nguyên, một
-//constructor nhận 2 tham số truyền vào và khởi tạo giá trị cho thuộc tính của class, một
-//phương thức tính tổng 2 số. Trong hàm main cho phép người dùng nhập vào giá trị của x,
-//y sau đó tính tổng 2 số và in ra màn hình console
 public class bai4 {
-    int x ;
-    int y ;
-    public bai4(){
-        x = 4;
-        y= 5 ;
-    }
-    public bai4(int a , int b){
-        x = a;
-        y = b;
-    }
-    public void nhap(){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("hay nhap x di :");
-        x = sc.nextInt();
-         System.out.println("hay nhap y di :");
-         y = sc.nextInt();
-    }
-    public int tong(){
-       int tong = x+y ;
-       return tong ;
-    }
-    public static void main(String[]args){
-      Scanner sc = new Scanner(System.in);
-     
-      bai4 v1 = new bai4();
-      v1.nhap();
-      System.out.println("tong x+y:"+v1.tong());
+    String ten ;
+    double diemToan ;
+    double diemHoa ;
+//constructor
+bai4(){
+    String ten = "" ;
+    double diemToan = 0 ;
+    double diemHoa = 0 ;
+}
+bai4( String t , double dt, double dh){
+    String ten = t ;
+    double diemToan = dt ;
+    double diemHoa = dh ;
+}
+//điểm trung bình
+public double diemtrungbinh(){
+    return  (this.diemToan + this.diemHoa)/2 ;
+}
+//nhập
+public void nhap(){
+Scanner sc = new Scanner(System.in);
+        System.out.print("Nhap ten: ");
+        this.ten = sc.nextLine();
+        System.out.print("Nhap diem Toan: ");
+        this.diemToan = sc.nextDouble();
+        System.out.print("Nhap diem Hoa: ");
+        this.diemHoa = sc.nextDouble();
+}
+//chạy nè
+public static void main(String[] args) {
+    bai4 v1 = new bai4();
+    v1.nhap();
+    v1.diemtrungbinh();
+    System.out.print(" ten : "+ v1.ten+ " DTB "+ v1.diemtrungbinh());
 }
 }

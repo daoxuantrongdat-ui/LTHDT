@@ -5,26 +5,32 @@ public class bai1 {
     int x;
     int y;
 
-    // Constructor: Khởi tạo giá trị ban đầu bằng 0
+    // Constructor k tham so
     public bai1() {
         x = 0;
         y = 0;
     }
 
-    // Khởi gán: Gán giá trị thông qua tham số
+    // Constructor co tham so
     public bai1(int a, int b) {
         x = a;
         y = b;
     }
 
-    // Di chuyển: Cộng thêm giá trị của tham số
-    public void di_chuyen(int dx, int dy) {
+    // Di chuyển Cộng thêm giá trị
+    public void dichuyen(int dx, int dy) {
         x += dx;
         y += dy;
     }
 
-    // Hiển thị: In giá trị ra màn hình console
+    // Hiển thị in giá tri
     public void hien_thi() {
-        System.out.println("Toa do: (x, y) = (" + x + ", " + y + ")");
+        System.out.println("Toa do (x, y) = (" + x + ", " + y + ")");
+    }
+    public static void main(String[] args) {
+        bai1 v1 = new bai1(2,3);
+        //v1.hien_thi();
+        v1.dichuyen(2,3);
+        v1.hien_thi();
     }
 }
