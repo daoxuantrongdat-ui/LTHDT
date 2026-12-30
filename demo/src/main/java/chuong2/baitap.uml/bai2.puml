@@ -1,0 +1,11 @@
+@startuml 
+skinparam ClassAttributeIconSize 0
+class Employee {
+    - hoTen: String
+    - cccd: String
+    + Employee()
+    + Employee(hoTen: String, cccd: String)
+    + nhap(): void
+    + xuat(): void
+}
+@enduml

@@ -1,0 +1,13 @@
+@startuml Bai8
+skinparam ClassAttributeIconSize 0
+class SanPham {
+    + tenSp: String
+    + donGia: double
+    + giamGia: double
+    + SanPham(tenSp: String, donGia: double, giamGia: double)
+    + SanPham(tenSp: String, donGia: double)
+    + getThueThuNhap(): double
+    + nhap(): void
+    + xuat(): void
+}
+@enduml

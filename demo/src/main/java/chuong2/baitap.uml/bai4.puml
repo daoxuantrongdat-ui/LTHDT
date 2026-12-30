@@ -1,0 +1,10 @@
+@startuml Bai4
+ skinparam ClassAttributeIconSize 0
+class Student {
+    - ten: String
+    - diemToan: double
+    - diemHoa: double
+    + Student(ten: String, diemToan: double, diemHoa: double)
+    + tinhDiemTB(): double
+}
+@enduml

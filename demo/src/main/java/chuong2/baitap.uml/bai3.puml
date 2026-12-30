@@ -1,0 +1,9 @@
+@startuml bai3
+skinparam ClassAttributeIconSize 0
+class PhepTinh {
+    - x: int
+    - y: int
+    + PhepTinh(x: int, y: int)
+    + tinhTong(): int
+}
+@enduml

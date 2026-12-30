@@ -3,41 +3,26 @@ package chuong2;
 import java.util.Scanner;
 
 public class bai3 {
-// thuộc tính
-    int x;
-    int y;
-//constructor
-    public bai3(){
-    this.x = 0;
-    this.y = 0;
+    //thuộc tính
+    private int x;
+    private int y;
+    //constructor
+public bai3(int x, int y) {
+        this.x = x;
+        this.y = y;
     }
-    public bai3(int x, int y){
-    this.x = x;
-    this.y = y;
+public int tinhTong() {
+        return this.x + this.y;
     }
-// tạo nhập xuất
-    public void nhap(){
+    public static void main(String[] args) {
+        //cho phep nhap tu ban phim
         Scanner sc = new Scanner(System.in);
-        System.out.println("x= :");
-        this.x = sc.nextInt();
-        System.out.println("y =:");
-        this.y = sc.nextInt();
-    }
-    public void xuat(){
-        System.out.println(" x = :"+x);
-        System.out.println(" y = :"+y);
-        
-    } 
-// tính tổng
-    public int tinhtong(){
-    return this.x + this.y;
-    }
-//chạy nè
-    public static void main(String[]args){
-        Scanner sc = new Scanner(System.in);
-        bai3 v1 = new bai3(2,3);
-        v1.tinhtong();
-        System.out.println(" tong = :"+ v1.tinhtong());
+        System.out.print("Nhap x: ");
+        int x = sc.nextInt();
+        System.out.print("Nhap y: ");
+        int y = sc.nextInt();
+        //tạo đối tượng của class va in ra ket qua
+        bai3 v1 = new bai3(x, y);
+        System.out.println("Tong x + y la : " + v1.tinhTong());
     }
 }
-

@@ -1,0 +1,21 @@
+@startuml Bai11
+skinparam ClassAttributeIconSize 0
+class SanPham {
+    - maSanPham: String
+    - tenSanPham: String
+    - donGia: double
+    - soLuongTonKho: int
+    + SanPham()
+    + SanPham(maSanPham: String, tenSanPham: String, donGia: double, soLuongTonKho: int)
+    + getMaSanPham(): String
+    + setMaSanPham(maSanPham: String): void
+    + getTenSanPham(): String
+    + setTenSanPham(tenSanPham: String): void
+    + getDonGia(): double
+    + setDonGia(donGia: double): void
+    + getSoLuongTonKho(): int
+    + setSoLuongTonKho(soLuongTonKho: int): void
+    + tinhTongGiaTriTonKho(): double
+    + banHang(soLuongBan: int): void
+}
+@enduml

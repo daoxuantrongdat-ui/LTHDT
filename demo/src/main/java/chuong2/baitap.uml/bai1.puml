@@ -1,0 +1,12 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Point {
+    ~ x: int
+    ~ y: int
+    + Point()
+    + khoi_gan(a: int, b: int): void
+    + di_chuyen(dx: int, dy: int): void
+    + hien_thi(): void
+}
+@enduml

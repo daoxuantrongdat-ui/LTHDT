@@ -1,0 +1,21 @@
+@startuml Bai10
+skinparam ClassAttributeIconSize 0
+class SinhVien {
+    - maSinhVien: String
+    - hoTen: String
+    - tuoi: int
+    - diemTrungBinh: double
+    + SinhVien()
+    + SinhVien(maSinhVien: String, hoTen: String, tuoi: int, diemTrungBinh: double)
+    + getMaSinhVien(): String
+    + setMaSinhVien(maSinhVien: String): void
+    + getHoTen(): String
+    + setHoTen(hoTen: String): void
+    + getTuoi(): int
+    + setTuoi(tuoi: int): void
+    + getDiemTrungBinh(): double
+    + setDiemTrungBinh(diemTrungBinh: double): void
+    + xepLoaiHocLuc(): String
+    + hienThiThongTin(): void
+}
+@enduml

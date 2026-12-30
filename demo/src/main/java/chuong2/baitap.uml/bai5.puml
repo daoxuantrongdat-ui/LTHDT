@@ -1,0 +1,12 @@
+@startuml Bai5
+skinparam ClassAttributeIconSize 0
+class HCN {
+    + Dai: int
+    + Rong: int
+    + HCN()
+    + HCN(dai: int, rong: int)
+    + nhap_hcn(): void
+    + dien_tich(): int
+    + isSquare(): void
+}
+@enduml

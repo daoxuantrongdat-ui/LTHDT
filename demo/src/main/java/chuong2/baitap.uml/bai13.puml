@@ -1,0 +1,21 @@
+@startuml Bai13
+skinparam ClassAttributeIconSize 0
+class NhanVien {
+    - maNhanVien: String
+    - hoTen: String
+    - luongCoBan: double
+    - soNgayCong: int
+    + NhanVien()
+    + NhanVien(maNhanVien: String, hoTen: String, luongCoBan: double, soNgayCong: int)
+    + getMaNhanVien(): String
+    + setMaNhanVien(maNhanVien: String): void
+    + getHoTen(): String
+    + setHoTen(hoTen: String): void
+    + getLuongCoBan(): double
+    + setLuongCoBan(luongCoBan: double): void
+    + getSoNgayCong(): int
+    + setSoNgayCong(soNgayCong: int): void
+    + tinhLuongThucLinh(): double
+    + hienthi(): void
+}
+@enduml

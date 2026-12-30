@@ -1,0 +1,16 @@
+@startuml Bai12
+skinparam ClassAttributeIconSize 0
+class HinhChuNhat {
+    - chieuDai: double = 1.0
+    - chieuRong: double = 1.0
+    + HinhChuNhat()
+    + HinhChuNhat(chieuDai: double, chieuRong: double)
+    + getChieuDai(): double
+    + setChieuDai(chieuDai: double): void
+    + getChieuRong(): double
+    + setChieuRong(chieuRong: double): void
+    + tinhChuVi(): double
+    + tinhDienTich(): double
+    + kiemTraHinhVuong(): boolean
+}
+@enduml
